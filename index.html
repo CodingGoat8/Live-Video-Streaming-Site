@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streaming Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1> Bharat Tube !</h1>
+    
+
+    <div class="tabs">
+        <button class="btn-tab active" data-tab="new">New</button>
+        <button class="btn-tab" data-tab="popular">Popular</button>
+        <button class="btn-tab" data-tab="trending">Trending</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Search by title (Nature, Mountains Videos, Peace)"
+        onkeyup="filterItems()">
+
+
+    <div class="grid" id="grid">
+
+    </div>
+
+    <div class="model" id="model" onclick="closeModel(event)">
+        <span class="close" onclick="closeModel(event)">&times;</span>
+        <!-- <iframe id="modelYoutube" class="model-content" frameborder="0" allowfullscreen></iframe> -->
+        <img id="modelImg" class="model-content">
+        <video id="modelVideo" class="model-content" controls autoplay poster=""></video>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
